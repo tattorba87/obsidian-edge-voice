@@ -26,6 +26,7 @@
 	"license": "MIT",
 	"packageManager": "bun@1.4.3",
 	"overrides": {
+		"eslint-plugin-n": "17.24.0",
 		"moment": "2.31.0"
 	},
 	"devDependencies": {
@@ -36,7 +37,7 @@
 		"@types/node": "24.10.1",
 		"esbuild": "0.28.2",
 		"eslint": "9.39.5",
-		"eslint-plugin-obsidianmd": "0.4.2",
+		"eslint-plugin-obsidianmd": "0.6.0",
 		"globals": "17.13.0",
 		"happy-dom": "21.0.4",
 		"lefthook": "2.2.2",
@@ -45,7 +46,7 @@
 		"pdfjs-dist": "4.10.38",
 		"prettier": "3.9.10",
 		"typescript": "5.9.3",
-		"typescript-eslint": "8.71.2",
+		"typescript-eslint": "8.76.0",
 		"vitest": "4.1.12"
 	}
 }
