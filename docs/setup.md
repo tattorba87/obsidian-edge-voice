@@ -13,7 +13,7 @@ Edge Voice doesn't install or download anything itself. Its speech engine is a s
 ```sh
 brew install uv
 uv venv --clear --managed-python ~/.edge-voice/engine --python 3.12
-uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.0/requirements-darwin-arm64-mlx.txt
+uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.1/requirements-darwin-arm64-mlx.txt
 # Optional TTS: read aloud
 ~/.edge-voice/engine/bin/edge-voice-engine voices get kokoro_af_bella --faster
 # Optional STT: English dictation
@@ -25,7 +25,7 @@ uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r http
 ```sh
 brew install uv
 uv venv --clear --managed-python ~/.edge-voice/engine --python 3.12
-uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.0/requirements-darwin-x64.txt
+uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.1/requirements-darwin-x64.txt
 # Optional TTS: read aloud
 ~/.edge-voice/engine/bin/edge-voice-engine voices get kokoro_af_bella
 # Optional STT: English dictation
@@ -37,7 +37,7 @@ uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r http
 ```powershell
 winget install --id=astral-sh.uv -e
 uv venv --clear --managed-python "$HOME\.edge-voice\engine" --python 3.12
-uv pip install --python "$HOME\.edge-voice\engine" --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.0/requirements-win32-x64.txt
+uv pip install --python "$HOME\.edge-voice\engine" --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.1/requirements-win32-x64.txt
 # Optional TTS: read aloud
 & "$HOME\.edge-voice\engine\Scripts\edge-voice-engine.exe" voices get kokoro_af_bella
 # Optional STT: English dictation
@@ -50,7 +50,7 @@ Open a new PowerShell window after installing uv, so it's found.
 
 ```sh
 uv venv --clear --managed-python ~/.edge-voice/engine --python 3.12
-uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.0/requirements-linux-x64.txt
+uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.1/requirements-linux-x64.txt
 # Optional TTS: read aloud
 ~/.edge-voice/engine/bin/edge-voice-engine voices get kokoro_af_bella
 # Optional STT: English dictation
@@ -68,7 +68,7 @@ What these do:
 - `voices get` downloads a TTS voice (see [Voices](voices.md)), checking every file against its fingerprint.
 - `models get medium` downloads the English streaming STT model, verifies each file against its size and SHA-256 fingerprint, and stores it in `~/.edge-voice/models/`. It is separate from TTS voices.
 
-**Check again verifies the engine installation**, not downloaded models or microphone permissions. Once dictation is enabled, click the mic and grant access when prompted. Existing installations need engine **0.4.0** for STT; updating the plugin doesn't update Python. See [engine updates](#updating-the-plugin-and-speech-engine).
+**Check again verifies the engine installation**, not downloaded models or microphone permissions. Once dictation is enabled, click the mic and grant access when prompted. Existing installations need engine **0.4.0 or later** for STT; updating the plugin doesn't update Python. See [engine updates](#updating-the-plugin-and-speech-engine).
 
 Everything goes into `~/.edge-voice` (about 100 MB for the engine, a few hundred MB more with the faster engine) and Moonshine's voice folder (see [Files outside your vault](privacy.md#files-outside-your-vault)). Nothing runs at login. To remove it all, delete those folders.
 
@@ -112,4 +112,4 @@ You can check the installed engine version directly:
 & "$HOME\.edge-voice\engine\Scripts\python.exe" -I -m edge_voice_engine --version
 ```
 
-**Updating from the TTS-only release:** your voice, speed, shortcuts and downloaded voices are kept, and dictation stays off until you turn it on. To use it, update the engine to 0.4.0, get a model under English dictation, then enable the feature. TTS still works with compatible engine 0.3.0, but that engine cannot dictate. ASR models also live outside the Python environment and survive a normal engine update. A changed model manifest can require rerunning its download command; a missing or damaged file is reported before loading it.
+**Updating from the TTS-only release:** your voice, speed, shortcuts and downloaded voices are kept, and dictation stays off until you turn it on. To use it, install the recommended engine, get a model under English dictation, then enable the feature. TTS still works with compatible engine 0.3.0, but that engine cannot dictate. ASR models also live outside the Python environment and survive a normal engine update. A changed model manifest can require rerunning its download command; a missing or damaged file is reported before loading it.

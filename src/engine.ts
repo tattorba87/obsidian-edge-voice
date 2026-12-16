@@ -13,7 +13,7 @@ import { childEnvironment } from "./environment";
  */
 
 /** The engine release these steps install, and the protocol this plugin speaks. */
-export const ENGINE_VERSION = "0.4.0";
+export const ENGINE_VERSION = "0.4.1";
 export const ENGINE_PROTOCOL = 1;
 const RELEASE = `https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-${ENGINE_VERSION}`;
 export const UV_INSTALL = "https://docs.astral.sh/uv/getting-started/installation/";
