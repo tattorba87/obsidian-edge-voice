@@ -64,7 +64,7 @@ describe("The engine's setup steps", () => {
 		expect(steps[1].command).toBe("uv venv --clear --managed-python ~/.edge-voice/engine --python 3.12");
 		expect(steps[2].command).toBe(
 			"uv pip install --python ~/.edge-voice/engine --require-hashes --no-build -r " +
-				"https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.0/requirements-darwin-arm64.txt",
+				"https://github.com/tattorba87/obsidian-edge-voice/releases/download/engine-0.4.1/requirements-darwin-arm64.txt",
 		);
 		// The file can be read before anything runs.
 		expect(steps[2].link).toBe(steps[2].command!.split(" -r ")[1]);

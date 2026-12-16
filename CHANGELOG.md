@@ -4,9 +4,11 @@ All notable changes to Edge Voice are listed here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-16
+
 ### Security
 
-- The next engine release will use filelock 4.3.2 on every supported platform to fix security advisories affecting 4.2.1.
+- Speech engine 0.4.1 uses filelock 4.3.2 on every supported platform to fix security advisories affecting 4.2.1. After updating the plugin, open **Settings → Edge Voice → Advanced → Speech engine** and follow the setup steps to update your engine. Your downloaded voices and dictation models carry over.
 - The tools that build the engine release's docopt wheel now use pip 26.2.2, which fixes CVE-2025-8869, CVE-2026-1703, CVE-2026-3219, CVE-2026-6357, CVE-2026-8643 and CVE-2026-13346. The `wheel` package (CVE-2026-24049) is no longer used, because setuptools builds the wheel itself. These tools only run on the release builder; they are not part of what you install.
 
 ## [0.2.2] - 2026-11-08
@@ -132,7 +134,8 @@ All notable changes to Edge Voice are listed here. The format follows [Keep a Ch
 - The speech engine starts isolated: Python and linker settings in your environment (`PYTHONPATH`, `DYLD_*`/`LD_*`) can't change what runs. It never downloads: a voice that isn't on your computer gets a notice with the command that fetches it.
 - The speech engine and its connection check what passes between them: voice IDs, text length, speed, audio and reply size; a stuck engine is restarted instead of blocking reading, and settings of the wrong type fall back to their defaults.
 
-[Unreleased]: https://github.com/tattorba87/obsidian-edge-voice/compare/0.2.2...HEAD
+[Unreleased]: https://github.com/tattorba87/obsidian-edge-voice/compare/0.2.3...HEAD
+[0.2.3]: https://github.com/tattorba87/obsidian-edge-voice/compare/0.2.2...0.2.3
 [0.2.2]: https://github.com/tattorba87/obsidian-edge-voice/compare/0.2.1...0.2.2
 [0.2.1]: https://github.com/tattorba87/obsidian-edge-voice/compare/0.2.0...0.2.1
 [0.2.0]: https://github.com/tattorba87/obsidian-edge-voice/compare/0.1.5...0.2.0

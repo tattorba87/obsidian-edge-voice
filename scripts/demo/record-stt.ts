@@ -309,7 +309,7 @@ async function main(): Promise<void> {
 			highlightTheme: "purple",
 			preloadVoice: false,
 			fasterEngine: false,
-			engineUpdateNotified: "0.4.0",
+			engineUpdateNotified: "0.4.1",
 		}),
 	);
 	await sandbox.launch(HOME, {}, true);
